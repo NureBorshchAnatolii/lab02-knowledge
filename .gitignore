@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+chroma_data/
+kb-agent/traces/
+kb-agent/logs/
+.DS_Store
+adk-agent
+docs
+eval
+results
